@@ -1,0 +1,1 @@
+Build a make.fun bounty entry: one original funny line (max 140 characters) about deploying code on a Friday, written by main.py to /output/entry.txt.
